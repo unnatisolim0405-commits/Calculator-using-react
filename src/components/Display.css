@@ -1,0 +1,27 @@
+.display {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    min-height: 88px;
+    margin-bottom: 16px;
+    padding: 14px 18px;
+    border-radius: 18px;
+    border: 1px solid #9f1239;
+    background: #2a020d;
+    overflow: hidden;
+}
+
+.display-history {
+    min-height: 18px;
+    font-size: 14px;
+    color: #fde68a;
+}
+
+.display-value {
+    max-width: 100%;
+    font-size: 32px;
+    color: #fff7ed;
+    word-break: break-all;
+    text-align: right;
+}

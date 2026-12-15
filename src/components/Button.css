@@ -1,0 +1,40 @@
+.btn {
+    height: 52px;
+    border-radius: 14px;
+    border: 1px solid #9f1239;
+    background: #831843;
+    color: #fff7ed;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-wide {
+    grid-column: span 2;
+}
+
+.btn-clear {
+    background: #f472b6;
+    border-color: #f472b6;
+    color: #4c0519;
+    font-weight: 700;
+}
+
+.btn-delete {
+    background: #2a020d;
+    color: #fda4af;
+    font-size: 14px;
+}
+
+.btn-operator {
+    background: #dc2626;
+    border-color: #dc2626;
+    color: #fff7ed;
+    font-weight: 700;
+}
+
+.btn-equals {
+    background: #facc15;
+    border-color: #facc15;
+    color: #422006;
+    font-weight: 700;
+}
